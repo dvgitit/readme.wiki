@@ -1,1 +1,13 @@
-Welcome to the readme wiki!
+# k3d
+
+```
+choco install -y k3d
+```
+
+```
+k3d cluster create mycluster
+```
+
+```
+docker run -itd --restart=unless-stopped --net=host -v /var/run/docker.sock:/var/run/docker.sock cnrancher/autok3s:v0.4.4
+```
